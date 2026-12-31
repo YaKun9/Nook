@@ -17,7 +17,7 @@
   <a href="#运行条件"><img src="https://img.shields.io/badge/Android-8.1%2B-20845D?logo=android&amp;logoColor=white" alt="Android 8.1 及以上" /></a>
   <a href="#主机"><img src="https://img.shields.io/badge/.NET-11-512BD4?logo=dotnet&amp;logoColor=white" alt=".NET 11" /></a>
   <a href="#主机"><img src="https://img.shields.io/badge/Native_AOT-Enabled-0EA5E9" alt="已启用 Native AOT" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22A06B" alt="MIT 许可证" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.1-22A06B" alt="MITNC-1.1 许可证" /></a>
 </p>
 
 <p align="center">
@@ -178,4 +178,4 @@ macOS 打包脚本按本机架构生成 `Nook.Desktop/bin/Release/Nook.app` 并�
 
 ## 许可
 
-Nook 采用 [MIT 许可证](LICENSE)。第三方组件及素材来源见[第三方说明](THIRD_PARTY_NOTICES.md)。
+Nook 采用 [MITNC-1.1 许可证](LICENSE)。第三方组件及素材来源见[第三方说明](THIRD_PARTY_NOTICES.md)。
